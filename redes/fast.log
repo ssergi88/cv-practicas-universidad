@@ -1,0 +1,25 @@
+05/13/2026-18:26:57.933146  [**] [1:2100366:8] GPL ICMP_INFO PING *NIX [**] [Classification: Misc activity] [Priority: 3] {ICMP} XXX.XXX.XXX.XXX:8 -> XXX.XXX.XXX.XXX:0
+05/13/2026-18:27:07.222625  [**] [1:2402000:7710] ET DROP Dshield Block Listed Source group 1 [**] [Classification: Misc Attack] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:19880 -> XXX.XXX.XXX.XXX:10542
+05/13/2026-18:27:43.848825  [**] [1:2010937:3] ET SCAN Suspicious inbound to mySQL port 3306 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:40358 -> XXX.XXX.XXX.XXX:3306
+05/13/2026-18:27:43.850734  [**] [1:2010936:3] ET SCAN Suspicious inbound to Oracle SQL port 1521 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:40654 -> XXX.XXX.XXX.XXX:1521
+05/13/2026-18:27:43.854900  [**] [1:2010935:3] ET SCAN Suspicious inbound to MSSQL port 1433 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:38464 -> XXX.XXX.XXX.XXX:1433
+05/13/2026-18:27:43.855329  [**] [1:2002910:6] ET SCAN Potential VNC Scan 5800-5820 [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:46134 -> XXX.XXX.XXX.XXX:5815
+05/13/2026-18:27:43.856258  [**] [1:2010939:3] ET SCAN Suspicious inbound to PostgreSQL port 5432 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:43746 -> XXX.XXX.XXX.XXX:5432
+05/13/2026-18:27:55.339581  [**] [1:2402000:7710] ET DROP Dshield Block Listed Source group 1 [**] [Classification: Misc Attack] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:9286 -> XXX.XXX.XXX.XXX:11106
+05/13/2026-18:32:02.876016  [**] [1:2403331:108093] ET CINS Active Threat Intelligence Poor Reputation IP group 32 [**] [Classification: Misc Attack] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:48391 -> XXX.XXX.XXX.XXX:443
+05/13/2026-18:32:36.857443  [**] [1:2403442:108093] ET CINS Active Threat Intelligence Poor Reputation IP group 143 [**] [Classification: Misc Attack] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:3575 -> XXX.XXX.XXX.XXX:40810
+05/13/2026-18:32:46.676713  [**] [1:2400009:4678] ET DROP Spamhaus DROP Listed Traffic Inbound group 10 [**] [Classification: Misc Attack] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:49876 -> XXX.XXX.XXX.XXX:32019
+05/13/2026-18:33:05.786551  [**] [1:2100366:8] GPL ICMP_INFO PING *NIX [**] [Classification: Misc activity] [Priority: 3] {ICMP} XXX.XXX.XXX.XXX:8 -> XXX.XXX.XXX.XXX:0
+05/13/2026-18:33:13.235270  [**] [1:2010937:3] ET SCAN Suspicious inbound to mySQL port 3306 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:41566 -> XXX.XXX.XXX.XXX:3306
+05/13/2026-18:33:13.237900  [**] [1:2010939:3] ET SCAN Suspicious inbound to PostgreSQL port 5432 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:59848 -> XXX.XXX.XXX.XXX:5432
+05/13/2026-18:33:13.238674  [**] [1:2010936:3] ET SCAN Suspicious inbound to Oracle SQL port 1521 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:36842 -> XXX.XXX.XXX.XXX:1521
+05/13/2026-18:33:13.240545  [**] [1:2002910:6] ET SCAN Potential VNC Scan 5800-5820 [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:37220 -> XXX.XXX.XXX.XXX:5802
+05/13/2026-18:33:13.242456  [**] [1:2010935:3] ET SCAN Suspicious inbound to MSSQL port 1433 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:44382 -> XXX.XXX.XXX.XXX:1433
+05/13/2026-18:33:15.869067  [**] [1:2403444:108093] ET CINS Active Threat Intelligence Poor Reputation IP group 145 [**] [Classification: Misc Attack] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:14289 -> XXX.XXX.XXX.XXX:1089
+05/13/2026-18:33:20.396236  [**] [1:2403367:108093] ET CINS Active Threat Intelligence Poor Reputation IP group 68 [**] [Classification: Misc Attack] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:33574 -> XXX.XXX.XXX.XXX:34568
+05/13/2026-18:34:57.430908  [**] [1:2403442:108093] ET CINS Active Threat Intelligence Poor Reputation IP group 143 [**] [Classification: Misc Attack] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:43442 -> XXX.XXX.XXX.XXX:8331
+05/13/2026-18:35:29.976121  [**] [1:2403498:108093] ET CINS Active Threat Intelligence Poor Reputation IP group 199 [**] [Classification: Misc Attack] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:48397 -> XXX.XXX.XXX.XXX:443
+05/13/2026-18:59:13.303700  [**] [1:2403357:108093] ET CINS Active Threat Intelligence Poor Reputation IP group 58 [**] [Classification: Misc Attack] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:39038 -> XXX.XXX.XXX.XXX:2379
+05/13/2026-18:59:18.613244  [**] [1:2402000:7710] ET DROP Dshield Block Listed Source group 1 [**] [Classification: Misc Attack] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:36314 -> XXX.XXX.XXX.XXX:44867
+05/13/2026-19:03:51.142605  [**] [1:2402000:7710] ET DROP Dshield Block Listed Source group 1 [**] [Classification: Misc Attack] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:26387 -> XXX.XXX.XXX.XXX:10109
+05/13/2026-19:05:05.841643  [**] [1:2403385:108093] ET CINS Active Threat Intelligence Poor Reputation IP group 86 [**] [Classification: Misc Attack] [Priority: 2] {TCP} XXX.XXX.XXX.XXX:24325 -> XXX.XXX.XXX.XXX:2095

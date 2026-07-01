@@ -1,0 +1,302 @@
+[2849 - Suricata-Main] 2026-05-13 08:42:22 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[2849 - Suricata-Main] 2026-05-13 08:42:22 Info: cpu: CPUs/cores online: 12
+[2849 - Suricata-Main] 2026-05-13 08:42:22 Info: suricata: Setting engine mode to IDS mode by default
+[2849 - Suricata-Main] 2026-05-13 08:42:22 Info: exception-policy: master exception-policy set to: auto
+[2849 - Suricata-Main] 2026-05-13 08:42:22 Warning: ioctl: Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+[2960 - Suricata-Main] 2026-05-13 08:42:22 Info: logopenfile: fast output device (regular) initialized: fast.log
+[2960 - Suricata-Main] 2026-05-13 08:42:22 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[2960 - Suricata-Main] 2026-05-13 08:42:22 Info: logopenfile: stats output device (regular) initialized: stats.log
+[2960 - Suricata-Main] 2026-05-13 08:42:22 Warning: detect: No rule files match the pattern /var/lib/suricata/rules/suricata.rules
+[2960 - Suricata-Main] 2026-05-13 08:42:22 Warning: detect: 1 rule files specified, but no rules were loaded!
+[2960 - Suricata-Main] 2026-05-13 08:42:22 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[2960 - Suricata-Main] 2026-05-13 08:42:22 Info: detect: 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[2960 - Suricata-Main] 2026-05-13 08:42:22 Error: af-packet: eth0: failed to find interface type: No such device
+[2960 - Suricata-Main] 2026-05-13 08:42:22 Info: runmodes: eth0: creating 12 threads
+[2960 - Suricata-Main] 2026-05-13 08:42:22 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[2966 - W#01-eth0] 2026-05-13 08:42:22 Error: af-packet: eth0: failed to find interface: No such device
+[2966 - W#01-eth0] 2026-05-13 08:42:22 Error: af-packet: eth0: failed to init socket for interface
+[2960 - Suricata-Main] 2026-05-13 08:42:22 Error: threads: thread "W#01-eth0" failed to start: flags 0423
+[2986 - Suricata-Main] 2026-05-13 08:42:22 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[2986 - Suricata-Main] 2026-05-13 08:42:22 Info: cpu: CPUs/cores online: 12
+[2986 - Suricata-Main] 2026-05-13 08:42:22 Info: suricata: Setting engine mode to IDS mode by default
+[2986 - Suricata-Main] 2026-05-13 08:42:22 Info: exception-policy: master exception-policy set to: auto
+[2986 - Suricata-Main] 2026-05-13 08:42:22 Warning: ioctl: Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+[2989 - Suricata-Main] 2026-05-13 08:42:22 Info: logopenfile: fast output device (regular) initialized: fast.log
+[2989 - Suricata-Main] 2026-05-13 08:42:22 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[2989 - Suricata-Main] 2026-05-13 08:42:22 Info: logopenfile: stats output device (regular) initialized: stats.log
+[2989 - Suricata-Main] 2026-05-13 08:42:22 Warning: detect: No rule files match the pattern /var/lib/suricata/rules/suricata.rules
+[2989 - Suricata-Main] 2026-05-13 08:42:22 Warning: detect: 1 rule files specified, but no rules were loaded!
+[2989 - Suricata-Main] 2026-05-13 08:42:22 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[2989 - Suricata-Main] 2026-05-13 08:42:22 Info: detect: 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[2989 - Suricata-Main] 2026-05-13 08:42:22 Error: af-packet: eth0: failed to find interface type: No such device
+[2989 - Suricata-Main] 2026-05-13 08:42:22 Info: runmodes: eth0: creating 12 threads
+[2989 - Suricata-Main] 2026-05-13 08:42:22 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[2993 - W#01-eth0] 2026-05-13 08:42:22 Error: af-packet: eth0: failed to find interface: No such device
+[2993 - W#01-eth0] 2026-05-13 08:42:22 Error: af-packet: eth0: failed to init socket for interface
+[2989 - Suricata-Main] 2026-05-13 08:42:22 Error: threads: thread "W#01-eth0" failed to start: flags 0423
+[3012 - Suricata-Main] 2026-05-13 08:42:23 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[3012 - Suricata-Main] 2026-05-13 08:42:23 Info: cpu: CPUs/cores online: 12
+[3012 - Suricata-Main] 2026-05-13 08:42:23 Info: suricata: Setting engine mode to IDS mode by default
+[3012 - Suricata-Main] 2026-05-13 08:42:23 Info: exception-policy: master exception-policy set to: auto
+[3012 - Suricata-Main] 2026-05-13 08:42:23 Warning: ioctl: Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+[3015 - Suricata-Main] 2026-05-13 08:42:23 Info: logopenfile: fast output device (regular) initialized: fast.log
+[3015 - Suricata-Main] 2026-05-13 08:42:23 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[3015 - Suricata-Main] 2026-05-13 08:42:23 Info: logopenfile: stats output device (regular) initialized: stats.log
+[3015 - Suricata-Main] 2026-05-13 08:42:23 Warning: detect: No rule files match the pattern /var/lib/suricata/rules/suricata.rules
+[3015 - Suricata-Main] 2026-05-13 08:42:23 Warning: detect: 1 rule files specified, but no rules were loaded!
+[3015 - Suricata-Main] 2026-05-13 08:42:23 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[3015 - Suricata-Main] 2026-05-13 08:42:23 Info: detect: 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[3015 - Suricata-Main] 2026-05-13 08:42:23 Error: af-packet: eth0: failed to find interface type: No such device
+[3015 - Suricata-Main] 2026-05-13 08:42:23 Info: runmodes: eth0: creating 12 threads
+[3015 - Suricata-Main] 2026-05-13 08:42:23 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[3019 - W#01-eth0] 2026-05-13 08:42:23 Error: af-packet: eth0: failed to find interface: No such device
+[3019 - W#01-eth0] 2026-05-13 08:42:23 Error: af-packet: eth0: failed to init socket for interface
+[3015 - Suricata-Main] 2026-05-13 08:42:23 Error: threads: thread "W#01-eth0" failed to start: flags 0423
+[3038 - Suricata-Main] 2026-05-13 08:42:23 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[3038 - Suricata-Main] 2026-05-13 08:42:23 Info: cpu: CPUs/cores online: 12
+[3038 - Suricata-Main] 2026-05-13 08:42:23 Info: suricata: Setting engine mode to IDS mode by default
+[3038 - Suricata-Main] 2026-05-13 08:42:23 Info: exception-policy: master exception-policy set to: auto
+[3038 - Suricata-Main] 2026-05-13 08:42:23 Warning: ioctl: Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+[3041 - Suricata-Main] 2026-05-13 08:42:23 Info: logopenfile: fast output device (regular) initialized: fast.log
+[3041 - Suricata-Main] 2026-05-13 08:42:23 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[3041 - Suricata-Main] 2026-05-13 08:42:23 Info: logopenfile: stats output device (regular) initialized: stats.log
+[3041 - Suricata-Main] 2026-05-13 08:42:23 Warning: detect: No rule files match the pattern /var/lib/suricata/rules/suricata.rules
+[3041 - Suricata-Main] 2026-05-13 08:42:23 Warning: detect: 1 rule files specified, but no rules were loaded!
+[3041 - Suricata-Main] 2026-05-13 08:42:23 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[3041 - Suricata-Main] 2026-05-13 08:42:23 Info: detect: 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[3041 - Suricata-Main] 2026-05-13 08:42:23 Error: af-packet: eth0: failed to find interface type: No such device
+[3041 - Suricata-Main] 2026-05-13 08:42:23 Info: runmodes: eth0: creating 12 threads
+[3041 - Suricata-Main] 2026-05-13 08:42:23 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[3045 - W#01-eth0] 2026-05-13 08:42:23 Error: af-packet: eth0: failed to find interface: No such device
+[3045 - W#01-eth0] 2026-05-13 08:42:23 Error: af-packet: eth0: failed to init socket for interface
+[3041 - Suricata-Main] 2026-05-13 08:42:23 Error: threads: thread "W#01-eth0" failed to start: flags 0423
+[3064 - Suricata-Main] 2026-05-13 08:42:24 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[3064 - Suricata-Main] 2026-05-13 08:42:24 Info: cpu: CPUs/cores online: 12
+[3064 - Suricata-Main] 2026-05-13 08:42:24 Info: suricata: Setting engine mode to IDS mode by default
+[3064 - Suricata-Main] 2026-05-13 08:42:24 Info: exception-policy: master exception-policy set to: auto
+[3064 - Suricata-Main] 2026-05-13 08:42:24 Warning: ioctl: Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+[3067 - Suricata-Main] 2026-05-13 08:42:24 Info: logopenfile: fast output device (regular) initialized: fast.log
+[3067 - Suricata-Main] 2026-05-13 08:42:24 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[3067 - Suricata-Main] 2026-05-13 08:42:24 Info: logopenfile: stats output device (regular) initialized: stats.log
+[3067 - Suricata-Main] 2026-05-13 08:42:24 Warning: detect: No rule files match the pattern /var/lib/suricata/rules/suricata.rules
+[3067 - Suricata-Main] 2026-05-13 08:42:24 Warning: detect: 1 rule files specified, but no rules were loaded!
+[3067 - Suricata-Main] 2026-05-13 08:42:24 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[3067 - Suricata-Main] 2026-05-13 08:42:24 Info: detect: 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[3067 - Suricata-Main] 2026-05-13 08:42:24 Error: af-packet: eth0: failed to find interface type: No such device
+[3067 - Suricata-Main] 2026-05-13 08:42:24 Info: runmodes: eth0: creating 12 threads
+[3067 - Suricata-Main] 2026-05-13 08:42:24 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[3071 - W#01-eth0] 2026-05-13 08:42:24 Error: af-packet: eth0: failed to find interface: No such device
+[3071 - W#01-eth0] 2026-05-13 08:42:24 Error: af-packet: eth0: failed to init socket for interface
+[3067 - Suricata-Main] 2026-05-13 08:42:24 Error: threads: thread "W#01-eth0" failed to start: flags 0423
+[2811 - Suricata-Main] 2026-05-13 17:31:58 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[2811 - Suricata-Main] 2026-05-13 17:31:58 Info: cpu: CPUs/cores online: 12
+[2811 - Suricata-Main] 2026-05-13 17:31:58 Info: suricata: Setting engine mode to IDS mode by default
+[2811 - Suricata-Main] 2026-05-13 17:31:58 Info: exception-policy: master exception-policy set to: auto
+[2811 - Suricata-Main] 2026-05-13 17:31:58 Warning: ioctl: Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+[2922 - Suricata-Main] 2026-05-13 17:31:58 Info: logopenfile: fast output device (regular) initialized: fast.log
+[2922 - Suricata-Main] 2026-05-13 17:31:58 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[2922 - Suricata-Main] 2026-05-13 17:31:58 Info: logopenfile: stats output device (regular) initialized: stats.log
+[2922 - Suricata-Main] 2026-05-13 17:31:58 Warning: detect: No rule files match the pattern /var/lib/suricata/rules/suricata.rules
+[2922 - Suricata-Main] 2026-05-13 17:31:58 Warning: detect: 1 rule files specified, but no rules were loaded!
+[2922 - Suricata-Main] 2026-05-13 17:31:58 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[2922 - Suricata-Main] 2026-05-13 17:31:58 Info: detect: 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[2922 - Suricata-Main] 2026-05-13 17:31:58 Error: af-packet: eth0: failed to find interface type: No such device
+[2922 - Suricata-Main] 2026-05-13 17:31:58 Info: runmodes: eth0: creating 12 threads
+[2922 - Suricata-Main] 2026-05-13 17:31:58 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[2928 - W#01-eth0] 2026-05-13 17:31:58 Error: af-packet: eth0: failed to find interface: No such device
+[2928 - W#01-eth0] 2026-05-13 17:31:58 Error: af-packet: eth0: failed to init socket for interface
+[2922 - Suricata-Main] 2026-05-13 17:31:58 Error: threads: thread "W#01-eth0" failed to start: flags 0423
+[2947 - Suricata-Main] 2026-05-13 17:31:58 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[2947 - Suricata-Main] 2026-05-13 17:31:58 Info: cpu: CPUs/cores online: 12
+[2947 - Suricata-Main] 2026-05-13 17:31:58 Info: suricata: Setting engine mode to IDS mode by default
+[2947 - Suricata-Main] 2026-05-13 17:31:58 Info: exception-policy: master exception-policy set to: auto
+[2947 - Suricata-Main] 2026-05-13 17:31:58 Warning: ioctl: Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+[2950 - Suricata-Main] 2026-05-13 17:31:59 Info: logopenfile: fast output device (regular) initialized: fast.log
+[2950 - Suricata-Main] 2026-05-13 17:31:59 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[2950 - Suricata-Main] 2026-05-13 17:31:59 Info: logopenfile: stats output device (regular) initialized: stats.log
+[2950 - Suricata-Main] 2026-05-13 17:31:59 Warning: detect: No rule files match the pattern /var/lib/suricata/rules/suricata.rules
+[2950 - Suricata-Main] 2026-05-13 17:31:59 Warning: detect: 1 rule files specified, but no rules were loaded!
+[2950 - Suricata-Main] 2026-05-13 17:31:59 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[2950 - Suricata-Main] 2026-05-13 17:31:59 Info: detect: 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[2950 - Suricata-Main] 2026-05-13 17:31:59 Error: af-packet: eth0: failed to find interface type: No such device
+[2950 - Suricata-Main] 2026-05-13 17:31:59 Info: runmodes: eth0: creating 12 threads
+[2950 - Suricata-Main] 2026-05-13 17:31:59 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[2954 - W#01-eth0] 2026-05-13 17:31:59 Error: af-packet: eth0: failed to find interface: No such device
+[2954 - W#01-eth0] 2026-05-13 17:31:59 Error: af-packet: eth0: failed to init socket for interface
+[2950 - Suricata-Main] 2026-05-13 17:31:59 Error: threads: thread "W#01-eth0" failed to start: flags 0423
+[2973 - Suricata-Main] 2026-05-13 17:31:59 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[2973 - Suricata-Main] 2026-05-13 17:31:59 Info: cpu: CPUs/cores online: 12
+[2973 - Suricata-Main] 2026-05-13 17:31:59 Info: suricata: Setting engine mode to IDS mode by default
+[2973 - Suricata-Main] 2026-05-13 17:31:59 Info: exception-policy: master exception-policy set to: auto
+[2973 - Suricata-Main] 2026-05-13 17:31:59 Warning: ioctl: Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+[2976 - Suricata-Main] 2026-05-13 17:31:59 Info: logopenfile: fast output device (regular) initialized: fast.log
+[2976 - Suricata-Main] 2026-05-13 17:31:59 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[2976 - Suricata-Main] 2026-05-13 17:31:59 Info: logopenfile: stats output device (regular) initialized: stats.log
+[2976 - Suricata-Main] 2026-05-13 17:31:59 Warning: detect: No rule files match the pattern /var/lib/suricata/rules/suricata.rules
+[2976 - Suricata-Main] 2026-05-13 17:31:59 Warning: detect: 1 rule files specified, but no rules were loaded!
+[2976 - Suricata-Main] 2026-05-13 17:31:59 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[2976 - Suricata-Main] 2026-05-13 17:31:59 Info: detect: 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[2976 - Suricata-Main] 2026-05-13 17:31:59 Error: af-packet: eth0: failed to find interface type: No such device
+[2976 - Suricata-Main] 2026-05-13 17:31:59 Info: runmodes: eth0: creating 12 threads
+[2976 - Suricata-Main] 2026-05-13 17:31:59 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[2980 - W#01-eth0] 2026-05-13 17:31:59 Error: af-packet: eth0: failed to find interface: No such device
+[2980 - W#01-eth0] 2026-05-13 17:31:59 Error: af-packet: eth0: failed to init socket for interface
+[2976 - Suricata-Main] 2026-05-13 17:31:59 Error: threads: thread "W#01-eth0" failed to start: flags 0423
+[2999 - Suricata-Main] 2026-05-13 17:31:59 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[2999 - Suricata-Main] 2026-05-13 17:31:59 Info: cpu: CPUs/cores online: 12
+[2999 - Suricata-Main] 2026-05-13 17:31:59 Info: suricata: Setting engine mode to IDS mode by default
+[2999 - Suricata-Main] 2026-05-13 17:31:59 Info: exception-policy: master exception-policy set to: auto
+[2999 - Suricata-Main] 2026-05-13 17:32:00 Warning: ioctl: Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+[3002 - Suricata-Main] 2026-05-13 17:32:00 Info: logopenfile: fast output device (regular) initialized: fast.log
+[3002 - Suricata-Main] 2026-05-13 17:32:00 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[3002 - Suricata-Main] 2026-05-13 17:32:00 Info: logopenfile: stats output device (regular) initialized: stats.log
+[3002 - Suricata-Main] 2026-05-13 17:32:00 Warning: detect: No rule files match the pattern /var/lib/suricata/rules/suricata.rules
+[3002 - Suricata-Main] 2026-05-13 17:32:00 Warning: detect: 1 rule files specified, but no rules were loaded!
+[3002 - Suricata-Main] 2026-05-13 17:32:00 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[3002 - Suricata-Main] 2026-05-13 17:32:00 Info: detect: 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[3002 - Suricata-Main] 2026-05-13 17:32:00 Error: af-packet: eth0: failed to find interface type: No such device
+[3002 - Suricata-Main] 2026-05-13 17:32:00 Info: runmodes: eth0: creating 12 threads
+[3002 - Suricata-Main] 2026-05-13 17:32:00 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[3006 - W#01-eth0] 2026-05-13 17:32:00 Error: af-packet: eth0: failed to find interface: No such device
+[3006 - W#01-eth0] 2026-05-13 17:32:00 Error: af-packet: eth0: failed to init socket for interface
+[3002 - Suricata-Main] 2026-05-13 17:32:00 Error: threads: thread "W#01-eth0" failed to start: flags 0423
+[3025 - Suricata-Main] 2026-05-13 17:32:00 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[3025 - Suricata-Main] 2026-05-13 17:32:00 Info: cpu: CPUs/cores online: 12
+[3025 - Suricata-Main] 2026-05-13 17:32:00 Info: suricata: Setting engine mode to IDS mode by default
+[3025 - Suricata-Main] 2026-05-13 17:32:00 Info: exception-policy: master exception-policy set to: auto
+[3025 - Suricata-Main] 2026-05-13 17:32:00 Warning: ioctl: Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+[3028 - Suricata-Main] 2026-05-13 17:32:00 Info: logopenfile: fast output device (regular) initialized: fast.log
+[3028 - Suricata-Main] 2026-05-13 17:32:00 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[3028 - Suricata-Main] 2026-05-13 17:32:00 Info: logopenfile: stats output device (regular) initialized: stats.log
+[3028 - Suricata-Main] 2026-05-13 17:32:00 Warning: detect: No rule files match the pattern /var/lib/suricata/rules/suricata.rules
+[3028 - Suricata-Main] 2026-05-13 17:32:00 Warning: detect: 1 rule files specified, but no rules were loaded!
+[3028 - Suricata-Main] 2026-05-13 17:32:00 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[3028 - Suricata-Main] 2026-05-13 17:32:00 Info: detect: 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[3028 - Suricata-Main] 2026-05-13 17:32:00 Error: af-packet: eth0: failed to find interface type: No such device
+[3028 - Suricata-Main] 2026-05-13 17:32:00 Info: runmodes: eth0: creating 12 threads
+[3028 - Suricata-Main] 2026-05-13 17:32:00 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[3032 - W#01-eth0] 2026-05-13 17:32:00 Error: af-packet: eth0: failed to find interface: No such device
+[3032 - W#01-eth0] 2026-05-13 17:32:00 Error: af-packet: eth0: failed to init socket for interface
+[3028 - Suricata-Main] 2026-05-13 17:32:00 Error: threads: thread "W#01-eth0" failed to start: flags 0423
+[10641 - Suricata-Main] 2026-05-13 18:10:06 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[10641 - Suricata-Main] 2026-05-13 18:10:06 Info: cpu: CPUs/cores online: 12
+[10641 - Suricata-Main] 2026-05-13 18:10:06 Info: suricata: Running suricata under test mode
+[10641 - Suricata-Main] 2026-05-13 18:10:06 Info: suricata: Setting engine mode to IDS mode by default
+[10641 - Suricata-Main] 2026-05-13 18:10:06 Info: exception-policy: master exception-policy set to: auto
+[10641 - Suricata-Main] 2026-05-13 18:10:06 Info: logopenfile: fast output device (regular) initialized: fast.log
+[10641 - Suricata-Main] 2026-05-13 18:10:06 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[10641 - Suricata-Main] 2026-05-13 18:10:06 Info: logopenfile: stats output device (regular) initialized: stats.log
+[10641 - Suricata-Main] 2026-05-13 18:10:10 Info: detect: 1 rule files processed. 49139 rules successfully loaded, 0 rules failed, 0
+[10641 - Suricata-Main] 2026-05-13 18:10:10 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[10641 - Suricata-Main] 2026-05-13 18:10:10 Info: detect: 49144 signatures processed. 1281 are IP-only rules, 5209 are inspecting packet payload, 42603 inspect application layer, 0 are decoder event only
+[10641 - Suricata-Main] 2026-05-13 18:10:18 Notice: suricata: Configuration provided was successfully loaded. Exiting.
+[10661 - Suricata-Main] 2026-05-13 18:10:54 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[10661 - Suricata-Main] 2026-05-13 18:10:54 Info: cpu: CPUs/cores online: 12
+[10661 - Suricata-Main] 2026-05-13 18:10:54 Info: suricata: Running suricata under test mode
+[10661 - Suricata-Main] 2026-05-13 18:10:54 Info: suricata: Setting engine mode to IDS mode by default
+[10661 - Suricata-Main] 2026-05-13 18:10:54 Info: exception-policy: master exception-policy set to: auto
+[10661 - Suricata-Main] 2026-05-13 18:10:54 Info: logopenfile: fast output device (regular) initialized: fast.log
+[10661 - Suricata-Main] 2026-05-13 18:10:54 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[10661 - Suricata-Main] 2026-05-13 18:10:54 Info: logopenfile: stats output device (regular) initialized: stats.log
+[10661 - Suricata-Main] 2026-05-13 18:10:57 Info: detect: 1 rule files processed. 49139 rules successfully loaded, 0 rules failed, 0
+[10661 - Suricata-Main] 2026-05-13 18:10:57 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[10661 - Suricata-Main] 2026-05-13 18:10:57 Info: detect: 49144 signatures processed. 1281 are IP-only rules, 5209 are inspecting packet payload, 42603 inspect application layer, 0 are decoder event only
+[10661 - Suricata-Main] 2026-05-13 18:11:06 Notice: suricata: Configuration provided was successfully loaded. Exiting.
+[10971 - Suricata-Main] 2026-05-13 18:26:37 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[10971 - Suricata-Main] 2026-05-13 18:26:37 Info: cpu: CPUs/cores online: 12
+[10971 - Suricata-Main] 2026-05-13 18:26:37 Info: suricata: Setting engine mode to IDS mode by default
+[10971 - Suricata-Main] 2026-05-13 18:26:37 Info: exception-policy: master exception-policy set to: auto
+[10971 - Suricata-Main] 2026-05-13 18:26:37 Info: ioctl: enp1s0: MTU 1500
+[10971 - Suricata-Main] 2026-05-13 18:26:37 Info: logopenfile: fast output device (regular) initialized: fast.log
+[10971 - Suricata-Main] 2026-05-13 18:26:37 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[10971 - Suricata-Main] 2026-05-13 18:26:37 Info: logopenfile: stats output device (regular) initialized: stats.log
+[10971 - Suricata-Main] 2026-05-13 18:26:40 Info: detect: 1 rule files processed. 49139 rules successfully loaded, 0 rules failed, 0
+[10971 - Suricata-Main] 2026-05-13 18:26:40 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[10971 - Suricata-Main] 2026-05-13 18:26:41 Info: detect: 49144 signatures processed. 1281 are IP-only rules, 5209 are inspecting packet payload, 42603 inspect application layer, 0 are decoder event only
+[10971 - Suricata-Main] 2026-05-13 18:26:49 Info: runmodes: enp1s0: creating 12 threads
+[10971 - Suricata-Main] 2026-05-13 18:26:49 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[10971 - Suricata-Main] 2026-05-13 18:26:49 Notice: threads: Threads created -> W: 12 FM: 1 FR: 1   Engine started.
+[10971 - Suricata-Main] 2026-05-13 18:28:10 Notice: suricata: Signal Received.  Stopping engine.
+[10971 - Suricata-Main] 2026-05-13 18:28:11 Info: suricata: time elapsed 81.708s
+[10971 - Suricata-Main] 2026-05-13 18:28:12 Info: counters: Alerts: 8
+[10971 - Suricata-Main] 2026-05-13 18:28:12 Notice: device: enp1s0: packets: 13738, drops: 0 (0.00%), invalid chksum: 0
+[11048 - Suricata-Main] 2026-05-13 18:31:32 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[11048 - Suricata-Main] 2026-05-13 18:31:32 Info: cpu: CPUs/cores online: 12
+[11048 - Suricata-Main] 2026-05-13 18:31:32 Info: suricata: Setting engine mode to IDS mode by default
+[11048 - Suricata-Main] 2026-05-13 18:31:32 Info: exception-policy: master exception-policy set to: auto
+[11048 - Suricata-Main] 2026-05-13 18:31:32 Info: ioctl: enp1s0: MTU 1500
+[11048 - Suricata-Main] 2026-05-13 18:31:32 Info: logopenfile: fast output device (regular) initialized: fast.log
+[11048 - Suricata-Main] 2026-05-13 18:31:32 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[11048 - Suricata-Main] 2026-05-13 18:31:32 Info: logopenfile: stats output device (regular) initialized: stats.log
+[11048 - Suricata-Main] 2026-05-13 18:31:36 Info: detect: 1 rule files processed. 49139 rules successfully loaded, 0 rules failed, 0
+[11048 - Suricata-Main] 2026-05-13 18:31:36 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[11048 - Suricata-Main] 2026-05-13 18:31:36 Info: detect: 49144 signatures processed. 1281 are IP-only rules, 5209 are inspecting packet payload, 42603 inspect application layer, 0 are decoder event only
+[11048 - Suricata-Main] 2026-05-13 18:31:44 Info: runmodes: enp1s0: creating 12 threads
+[11048 - Suricata-Main] 2026-05-13 18:31:44 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[11048 - Suricata-Main] 2026-05-13 18:31:45 Notice: threads: Threads created -> W: 12 FM: 1 FR: 1   Engine started.
+[11048 - Suricata-Main] 2026-05-13 18:35:54 Notice: suricata: Signal Received.  Stopping engine.
+[11048 - Suricata-Main] 2026-05-13 18:35:55 Info: suricata: time elapsed 250.878s
+[11048 - Suricata-Main] 2026-05-13 18:35:56 Info: counters: Alerts: 13
+[11048 - Suricata-Main] 2026-05-13 18:35:56 Notice: device: enp1s0: packets: 38339, drops: 0 (0.00%), invalid chksum: 2
+[12210 - Suricata-Main] 2026-05-13 18:58:59 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[12210 - Suricata-Main] 2026-05-13 18:58:59 Info: cpu: CPUs/cores online: 12
+[12210 - Suricata-Main] 2026-05-13 18:58:59 Info: suricata: Setting engine mode to IDS mode by default
+[12210 - Suricata-Main] 2026-05-13 18:58:59 Info: exception-policy: master exception-policy set to: auto
+[12210 - Suricata-Main] 2026-05-13 18:58:59 Info: ioctl: enp1s0: MTU 1500
+[12210 - Suricata-Main] 2026-05-13 18:58:59 Info: logopenfile: fast output device (regular) initialized: fast.log
+[12210 - Suricata-Main] 2026-05-13 18:58:59 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[12210 - Suricata-Main] 2026-05-13 18:58:59 Info: logopenfile: tls-log output device (regular) initialized: tls.log
+[12210 - Suricata-Main] 2026-05-13 18:58:59 Info: logopenfile: stats output device (regular) initialized: stats.log
+[12210 - Suricata-Main] 2026-05-13 18:59:03 Info: detect: 1 rule files processed. 49139 rules successfully loaded, 0 rules failed, 0
+[12210 - Suricata-Main] 2026-05-13 18:59:03 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[12210 - Suricata-Main] 2026-05-13 18:59:03 Info: detect: 49144 signatures processed. 1281 are IP-only rules, 5209 are inspecting packet payload, 42603 inspect application layer, 0 are decoder event only
+[12210 - Suricata-Main] 2026-05-13 18:59:12 Info: runmodes: enp1s0: creating 12 threads
+[12210 - Suricata-Main] 2026-05-13 18:59:12 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[12210 - Suricata-Main] 2026-05-13 18:59:12 Notice: threads: Threads created -> W: 12 FM: 1 FR: 1   Engine started.
+[12210 - Suricata-Main] 2026-05-13 18:59:43 Notice: suricata: Signal Received.  Stopping engine.
+[12210 - Suricata-Main] 2026-05-13 18:59:44 Info: suricata: time elapsed 31.946s
+[12253 - W#01-enp1s0] 2026-05-13 18:59:45 Info: log-tlslog: TLS logger logged 0 requests
+[12254 - W#02-enp1s0] 2026-05-13 18:59:45 Info: log-tlslog: TLS logger logged 0 requests
+[12255 - W#03-enp1s0] 2026-05-13 18:59:45 Info: log-tlslog: TLS logger logged 0 requests
+[12256 - W#04-enp1s0] 2026-05-13 18:59:45 Info: log-tlslog: TLS logger logged 0 requests
+[12257 - W#05-enp1s0] 2026-05-13 18:59:45 Info: log-tlslog: TLS logger logged 0 requests
+[12258 - W#06-enp1s0] 2026-05-13 18:59:45 Info: log-tlslog: TLS logger logged 0 requests
+[12259 - W#07-enp1s0] 2026-05-13 18:59:45 Info: log-tlslog: TLS logger logged 0 requests
+[12260 - W#08-enp1s0] 2026-05-13 18:59:45 Info: log-tlslog: TLS logger logged 0 requests
+[12261 - W#09-enp1s0] 2026-05-13 18:59:45 Info: log-tlslog: TLS logger logged 0 requests
+[12262 - W#10-enp1s0] 2026-05-13 18:59:45 Info: log-tlslog: TLS logger logged 0 requests
+[12263 - W#11-enp1s0] 2026-05-13 18:59:45 Info: log-tlslog: TLS logger logged 0 requests
+[12264 - W#12-enp1s0] 2026-05-13 18:59:45 Info: log-tlslog: TLS logger logged 0 requests
+[12210 - Suricata-Main] 2026-05-13 18:59:45 Info: counters: Alerts: 2
+[12210 - Suricata-Main] 2026-05-13 18:59:45 Notice: device: enp1s0: packets: 4375, drops: 0 (0.00%), invalid chksum: 0
+[12639 - Suricata-Main] 2026-05-13 19:03:24 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[12639 - Suricata-Main] 2026-05-13 19:03:24 Info: cpu: CPUs/cores online: 12
+[12639 - Suricata-Main] 2026-05-13 19:03:24 Info: suricata: Setting engine mode to IDS mode by default
+[12639 - Suricata-Main] 2026-05-13 19:03:24 Info: exception-policy: master exception-policy set to: auto
+[12639 - Suricata-Main] 2026-05-13 19:03:24 Info: ioctl: enp1s0: MTU 1500
+[12639 - Suricata-Main] 2026-05-13 19:03:24 Info: logopenfile: fast output device (regular) initialized: fast.log
+[12639 - Suricata-Main] 2026-05-13 19:03:24 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[12639 - Suricata-Main] 2026-05-13 19:03:24 Info: logopenfile: tls-log output device (regular) initialized: tls.log
+[12639 - Suricata-Main] 2026-05-13 19:03:24 Info: logopenfile: stats output device (regular) initialized: stats.log
+[12639 - Suricata-Main] 2026-05-13 19:03:28 Info: detect: 1 rule files processed. 49139 rules successfully loaded, 0 rules failed, 0
+[12639 - Suricata-Main] 2026-05-13 19:03:28 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[12639 - Suricata-Main] 2026-05-13 19:03:28 Info: detect: 49144 signatures processed. 1281 are IP-only rules, 5209 are inspecting packet payload, 42603 inspect application layer, 0 are decoder event only
+[12639 - Suricata-Main] 2026-05-13 19:03:37 Info: runmodes: enp1s0: creating 12 threads
+[12639 - Suricata-Main] 2026-05-13 19:03:37 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[12639 - Suricata-Main] 2026-05-13 19:03:37 Notice: threads: Threads created -> W: 12 FM: 1 FR: 1   Engine started.
+[12639 - Suricata-Main] 2026-05-13 19:05:14 Notice: suricata: Signal Received.  Stopping engine.
+[12639 - Suricata-Main] 2026-05-13 19:05:15 Info: suricata: time elapsed 98.626s
+[12693 - W#01-enp1s0] 2026-05-13 19:05:16 Info: log-tlslog: TLS logger logged 3 requests
+[12694 - W#02-enp1s0] 2026-05-13 19:05:16 Info: log-tlslog: TLS logger logged 1 requests
+[12695 - W#03-enp1s0] 2026-05-13 19:05:16 Info: log-tlslog: TLS logger logged 0 requests
+[12696 - W#04-enp1s0] 2026-05-13 19:05:16 Info: log-tlslog: TLS logger logged 0 requests
+[12697 - W#05-enp1s0] 2026-05-13 19:05:16 Info: log-tlslog: TLS logger logged 0 requests
+[12698 - W#06-enp1s0] 2026-05-13 19:05:16 Info: log-tlslog: TLS logger logged 2 requests
+[12699 - W#07-enp1s0] 2026-05-13 19:05:16 Info: log-tlslog: TLS logger logged 1 requests
+[12700 - W#08-enp1s0] 2026-05-13 19:05:16 Info: log-tlslog: TLS logger logged 0 requests
+[12701 - W#09-enp1s0] 2026-05-13 19:05:16 Info: log-tlslog: TLS logger logged 1 requests
+[12702 - W#10-enp1s0] 2026-05-13 19:05:16 Info: log-tlslog: TLS logger logged 2 requests
+[12703 - W#11-enp1s0] 2026-05-13 19:05:16 Info: log-tlslog: TLS logger logged 1 requests
+[12704 - W#12-enp1s0] 2026-05-13 19:05:16 Info: log-tlslog: TLS logger logged 2 requests
+[12639 - Suricata-Main] 2026-05-13 19:05:16 Info: counters: Alerts: 2
+[12639 - Suricata-Main] 2026-05-13 19:05:16 Notice: device: enp1s0: packets: 14914, drops: 0 (0.00%), invalid chksum: 0
