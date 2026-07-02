@@ -1,10 +1,20 @@
+# Privado / agentes
+CLAUDE.md
+plan/
+
+# Entorno
+.env
+.env.*
+.venv/
+venv/
+
+# Node
+node_modules/
+
 # Python
 __pycache__/
 *.py[cod]
 *.egg-info/
-.venv/
-venv/
-.env
 
 # Jupyter
 .ipynb_checkpoints/
@@ -16,5 +26,12 @@ venv/
 .vscode/
 .idea/
 
-# Logs grandes que no aportan al repo
+# Logs y artefactos sensibles
 *.log.old
+logs/
+*.socket
+
+# Datos de cliente
+clients.json
+clientes/
+Pumping_Iron/
